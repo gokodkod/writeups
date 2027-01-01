@@ -3,6 +3,10 @@
 - type: github
   icon: "fab fa-github"
 
+- type: tryhackme
+  icon: "fas fa-flag" # Font Awesome has no TryHackMe brand icon
+  url: "https://tryhackme.com/p/GoKodKod"
+
 - type: twitter
   icon: "fa-brands fa-x-twitter"
 

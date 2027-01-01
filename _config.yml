@@ -28,8 +28,9 @@ url: "https://gokodkod.github.io"
 github:
   username: gokodkod
 
-twitter:
-  username: # change to your Twitter username
+# Disabled: an empty username still renders <meta name="twitter:site" content="@">
+# twitter:
+#   username:
 
 social:
   # Change to your full name.
